@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/React-Router/static/css/main.380c5b69.css",
+    "main.js": "/React-Router/static/js/main.aa8c1a2d.js",
+    "static/media/signup.png": "/React-Router/static/media/signup.b431d919de01b6515dd6.png",
+    "static/media/login.png": "/React-Router/static/media/login.4d877a447365e5137b67.png",
+    "static/media/frame.png": "/React-Router/static/media/frame.3a238e5f26d676376e1d.png",
+    "static/media/Logo.svg": "/React-Router/static/media/Logo.fd896773ef070a122541fd8722efa10f.svg",
+    "index.html": "/React-Router/index.html",
+    "main.380c5b69.css.map": "/React-Router/static/css/main.380c5b69.css.map",
+    "main.aa8c1a2d.js.map": "/React-Router/static/js/main.aa8c1a2d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.380c5b69.css",
+    "static/js/main.aa8c1a2d.js"
+  ]
+}
